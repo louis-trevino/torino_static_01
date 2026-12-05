@@ -101,12 +101,15 @@ export const contact = {
 // The section is hidden when this list is empty.
 // TODO: the entries below are placeholders; replace with real clients (with their permission) before going live.
 export const clients = [
-  { name: 'Client One', logo: 'img/clients/client-1.svg' },
-  { name: 'Client Two', logo: 'img/clients/client-2.svg' },
-  { name: 'Client Three', logo: 'img/clients/client-3.svg' },
-  { name: 'Client Four', logo: 'img/clients/client-4.svg' },
-  { name: 'Client Five', logo: 'img/clients/client-5.svg' },
-  { name: 'Client Six', logo: 'img/clients/client-6.svg' },
+  { name: 'City of Toronto', logo: 'img/clients_bw/Toronto_logo_bw_01.jpeg' },
+  { name: 'BMO Financial Group', logo: 'img/clients_bw/BMO_logo_bw_01.jpeg' },
+  { name: 'TCS', logo: 'img/clients_bw/TCS_logo_bw_01.jpeg' },  
+  { name: 'Ontario Ministry of the Environment', logo: 'img/clients_bw/Ontario_logo_bw_01.jpeg' },
+  { name: 'NTT Data', logo: 'img/clients_bw/NTT_Data_logo_bw_01.jpeg' },
+  { name: 'OLG', logo: 'img/clients_bw/OLG_logo_bw_01.jpeg' },
+  { name: 'Bell Canada', logo: 'img/clients_bw/Bell_logo_bw_01.jpeg' },
+  { name: 'BrainRidge', logo: 'img/clients_bw/BrainRidge_logo_bw_01.jpeg' },
+  { name: 'Canadian House of Commons', logo: 'img/clients_bw/HOC_logo_bw_01.jpeg' },
 ]
 
 // `items` lists what is actually stored in each category; it feeds the Cookie Policy table.

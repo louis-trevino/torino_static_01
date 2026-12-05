@@ -10,7 +10,7 @@ import { clients } from '../content'
       </h2>
       <ul class="list-unstyled row row-cols-2 row-cols-md-3 row-cols-lg-6 g-4 align-items-center mb-0">
         <li v-for="client in clients" :key="client.name" class="col text-center">
-          <img :src="client.logo" :alt="client.name" class="client-logo" loading="lazy" width="200" height="48" />
+          <img :src="client.logo" :alt="client.name" :title="client.name" class="client-logo" loading="lazy" width="200" height="200" />
         </li>
       </ul>
     </div>
