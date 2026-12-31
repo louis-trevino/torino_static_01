@@ -12,6 +12,7 @@ export default defineConfig({
       input: {
         main: resolve(import.meta.dirname, 'index.html'),
         privacy: resolve(import.meta.dirname, 'privacy.html'),
+        portfolio: resolve(import.meta.dirname, 'team/luis_c_trevino.html'),
       },
     },
   },

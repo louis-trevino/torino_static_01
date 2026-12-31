@@ -97,20 +97,64 @@ export const contact = {
   intro: "Tell us about your project and we'll get back to you within one business day.",
 }
 
-// Client logos shown under the hero. Files live in public/img/clients/.
+// Client logos shown under the hero. Files live in public/img/clients_bw/small/
+// (360 px copies of the originals in public/img/clients_bw/).
 // The section is hidden when this list is empty.
-// TODO: the entries below are placeholders; replace with real clients (with their permission) before going live.
 export const clients = [
-  { name: 'City of Toronto', logo: 'img/clients_bw/Toronto_logo_bw_01.jpeg' },
-  { name: 'BMO Financial Group', logo: 'img/clients_bw/BMO_logo_bw_01.jpeg' },
-  { name: 'TCS', logo: 'img/clients_bw/TCS_logo_bw_01.jpeg' },  
-  { name: 'Ontario Ministry of the Environment', logo: 'img/clients_bw/Ontario_logo_bw_01.jpeg' },
-  { name: 'NTT Data', logo: 'img/clients_bw/NTT_Data_logo_bw_01.jpeg' },
-  { name: 'OLG', logo: 'img/clients_bw/OLG_logo_bw_01.jpeg' },
-  { name: 'Bell Canada', logo: 'img/clients_bw/Bell_logo_bw_01.jpeg' },
-  { name: 'BrainRidge', logo: 'img/clients_bw/BrainRidge_logo_bw_01.jpeg' },
-  { name: 'Canadian House of Commons', logo: 'img/clients_bw/HOC_logo_bw_01.jpeg' },
+  { name: 'City of Toronto', logo: 'img/clients_bw/small/Toronto_logo_bw_01.webp' },
+  { name: 'BMO Financial Group', logo: 'img/clients_bw/small/BMO_logo_bw_01.webp' },
+  { name: 'TCS', logo: 'img/clients_bw/small/TCS_logo_bw_01.webp' },  
+  { name: 'Ontario Ministry of the Environment', logo: 'img/clients_bw/small/Ontario_logo_bw_01.webp' },
+  { name: 'NTT Data', logo: 'img/clients_bw/small/NTT_Data_logo_bw_01.webp' },
+  { name: 'OLG', logo: 'img/clients_bw/small/OLG_logo_bw_01.webp' },
+  { name: 'Bell Canada', logo: 'img/clients_bw/small/Bell_logo_bw_01.webp' },
+  { name: 'BrainRidge', logo: 'img/clients_bw/small/BrainRidge_logo_bw_01.webp' },
+  { name: 'Canadian House of Commons', logo: 'img/clients_bw/small/HOC_logo_bw_01.webp' },
 ]
+
+// Projects on the portfolio page. `technology` feeds its filters, so spell each one the same way every time.
+// Projects with a `link` are shown first, as demos.
+export const devProjects = [
+  { name: "Canadian Joint Replacement Registry (CJRR) app", technology: ['Java', 'Spring'], client: 'Canadian Institute for Health Information (CIHI)', logo: 'img/clients_bw/small/CIHI_logo_bw_01.webp' },
+  { name: "Re-Architecture of City of Toronto's CMS", technology: ['Java', 'OpenText'], client: 'City of Toronto', logo: 'img/clients_bw/small/Toronto_logo_bw_01.webp' },
+  { name: "Project Tracking Portal (PTP) applications", technology: ['REST API', 'Spring'], client: 'City of Toronto', logo: 'img/clients_bw/small/Toronto_logo_bw_01.webp' },
+  { name: "Re-Architecture of BMO Financial Group's CMS", technology: ['Java', 'OpenText'], client: 'BMO Financial Group', logo: 'img/clients_bw/small/BMO_logo_bw_01.webp' },
+  { name: "Re-Architecture of SunLife Financial's Advisor site", technology: ['Java', 'OpenText'], client: 'TCS', logo: 'img/clients_bw/small/TCS_logo_bw_01.webp' },  
+  { name: "DWIS app", technology: ['Java', 'Spring'], client: 'Ontario Ministry of the Environment', logo: 'img/clients_bw/small/Ontario_logo_bw_01.webp' },
+  { name: "Shoppers Drug Mart's Central Data Repository", technology: ['Web Services', 'Java'], client: 'NTT Data', logo: 'img/clients_bw/small/NTT_Data_logo_bw_01.webp' },
+  { name: "Quick Ticket app", technology: ['Java', 'REST API', 'Spring Boot'], client: 'Ontario Lottery and Gaming (OLG)', logo: 'img/clients_bw/small/OLG_logo_bw_01.webp' },
+  { name: "Lotto Express app", technology: ['Java', 'REST API', 'Spring Boot'], client: 'Ontario Lottery and Gaming (OLG)', logo: 'img/clients_bw/small/OLG_logo_bw_01.webp' },
+  { name: "Insurance XSLT Mapping app", technology: ['REST API', 'Spring Boot', 'React', 'XSLT'], client: 'WTW', logo: 'img/clients_bw/small/WTW_logo_bw_01.webp' },
+  { name: "WAF Monitor app", technology: ['REST API', 'Spring Boot', 'React'], client: 'Bell Canada', logo: 'img/clients_bw/small/Bell_logo_bw_01.webp' },
+  { name: "Big IP Extractor", technology: ['REST API', 'Golang'], client: 'Bell Canada', logo: 'img/clients_bw/small/Bell_logo_bw_01.webp' },
+  { name: "File Transfer microservice", technology: ['REST API', 'Golang', 'React'], client: 'Bell Canada', logo: 'img/clients_bw/small/Bell_logo_bw_01.webp' },
+  { name: "Big IP Status microservice", technology: ['REST API', 'Golang', 'React'], client: 'Bell Canada', logo: 'img/clients_bw/small/Bell_logo_bw_01.webp' },
+  { name: "Asset Inventory app", technology: ['GraphQL', 'Golang', 'React'], client: 'Bell Canada', logo: 'img/clients_bw/small/Bell_logo_bw_01.webp' },
+  { name: "Security Report app", technology: ['GraphQL', 'Golang', 'React'], client: 'Bell Canada', logo: 'img/clients_bw/small/Bell_logo_bw_01.webp' },
+  { name: "ServiceNow information app", technology: ['REST API', 'Golang'], client: 'Bell Canada', logo: 'img/clients_bw/small/Bell_logo_bw_01.webp' },
+  { name: "Migration of BMO Financial Group's CMS", technology: ['OpenText', 'Java'], client: 'BrainRidge', logo: 'img/clients_bw/small/BrainRidge_logo_bw_01.webp' },
+  { name: "Self-Service Terminal (SST) Gaming gateway app", technology: ['Java', 'REST API', 'Spring Boot'], client: 'Ontario Lottery and Gaming (OLG)', logo: 'img/clients_bw/small/OLG_logo_bw_01.webp' },
+  { name: "Headless CMS Architecture proposal for Canadian House of Commons", technology: ['Agility CMS', 'Kontent.ai', 'React'], client: 'Canadian House of Commons', logo: 'img/clients_bw/small/HOC_logo_bw_01.webp' },
+  { name: "Sports Gaming apps (Proline, Pools)", technology: ['Java', 'REST API', 'Spring Boot'], client: 'Ontario Lottery and Gaming (OLG)', logo: 'img/clients_bw/small/OLG_logo_bw_01.webp' },
+  { name: "Super Glasses Hybrid RAG pipeline", technology: ['Python', 'LangChain', 'LangSmith', 'Pinecone'], client: 'Torino Consulting', logo: 'img/clients_bw/small/Torino_logo_bw_01.webp', link: "https://www.loom.com/share/e11b085019cc4253b5bd817b9b19f1e0" },
+  { name: "Multi Agent Marketing Research app", technology: ['Python', 'LangChain', 'LangSmith'], client: 'Torino Consulting', logo: 'img/clients_bw/small/Torino_logo_bw_01.webp', link: "https://www.loom.com/share/56173714f6f744b6ab076bab58692651" },
+]
+
+// Intro of the portfolio page (team/luis_c_trevino.html), which lists devProjects.
+export const portfolio = {
+  name: 'Luis C. Trevino',
+  role: 'Software Developer and Architect',
+  photo: { src: 'img/team/luis_c_trevino/img_luis_c_trevino_01.jpg', alt: 'Illustrated portrait of Luis C. Trevino' },
+  bio: [
+    'I build back-end applications and content platforms for Canadian public institutions, banking, telecom and gaming, mostly in Java and Golang.',
+    'At Torino Consulting I build RAG pipelines and multi-agent apps in Python.',
+  ],
+  // Contact links under the bio, e.g. { label: 'LinkedIn', url: 'https://...' } or 'mailto:...'
+  links: [
+    { label: 'louis.trevino@gmail.com', url: 'mailto:louis.trevino@gmail.com' },
+    { label: 'LinkedIn', url: 'https://www.linkedin.com/in/louistrevino/' },
+  ],
+}
 
 // `items` lists what is actually stored in each category; it feeds the Cookie Policy table.
 export const cookieCategories = [

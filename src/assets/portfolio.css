@@ -1,0 +1,398 @@
+/* Portfolio page only. The client logos are black on white, so `multiply`
+   prints them as black ink on whatever colour is behind them. */
+:root {
+  --field: #8cc8ff;
+  --field-pale: #e2f1ff;
+  --ink: #000;
+  --paper: #fff;
+  --grey: #595959;
+  --rule: #dcdcdc;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 1.0625rem/1.5 'Archivo Variable', system-ui, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+h1,
+h2,
+h3,
+p,
+ul {
+  margin: 0;
+  padding: 0;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 0.2em;
+}
+
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+
+h2 {
+  font-size: 1.0625rem;
+  font-weight: 700;
+}
+
+.wrap {
+  width: min(100% - 2.5rem, 76rem);
+  margin-inline: auto;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.skip {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 1;
+  padding: 0.6rem 1rem;
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.skip:not(:focus) {
+  transform: translateY(-200%);
+}
+
+.logo {
+  display: block;
+  overflow: hidden;
+  mix-blend-mode: multiply;
+}
+
+/* Some logo files have a thin frame at the edge; the zoom crops it out. */
+.logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transform: scale(1.04);
+}
+
+/* Intro */
+.field {
+  background: var(--field);
+  padding-bottom: 4.5rem;
+}
+
+.intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) min(35vw, 27rem);
+  grid-template-areas:
+    'home home'
+    'name photo'
+    'about photo';
+  grid-template-rows: auto auto 1fr;
+  column-gap: 3rem;
+  padding-top: 1.5rem;
+}
+
+.home {
+  grid-area: home;
+  justify-self: start;
+  margin-bottom: clamp(1.5rem, 4vw, 3rem);
+  padding-block: 0.4rem;
+  font-weight: 600;
+}
+
+h1 {
+  grid-area: name;
+  margin: 0 0 clamp(1.5rem, 3vw, 2.25rem) -0.05em;
+  font-size: clamp(3rem, 9vw, 7.9rem);
+  font-weight: 800;
+  font-stretch: 125%;
+  line-height: 0.95;
+  letter-spacing: -0.035em;
+}
+
+.photo {
+  grid-area: photo;
+  align-self: start;
+  aspect-ratio: 1;
+  overflow: hidden;
+}
+
+/* The zoom crops the white margin at the edge of the picture. */
+.photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.03);
+}
+
+.about {
+  grid-area: about;
+  display: grid;
+  gap: 1rem;
+  align-content: start;
+}
+
+.role {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.bio {
+  display: grid;
+  gap: 0.75rem;
+  max-width: 34rem;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+  font-weight: 600;
+}
+
+/* Filter */
+.filter {
+  margin-top: clamp(3rem, 6vw, 5rem);
+}
+
+.filter:focus {
+  outline: none;
+}
+
+.filter-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.25rem 2rem;
+}
+
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.9rem;
+}
+
+.options button {
+  min-height: 2.75rem;
+  padding: 0 1rem;
+  border: 2px solid var(--ink);
+  border-radius: 99px;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.options button:hover {
+  background: var(--field-pale);
+}
+
+.options button[aria-pressed='true'] {
+  background: var(--ink);
+  color: var(--field);
+}
+
+.count {
+  margin-left: 0.2rem;
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Projects with a demo */
+.featured {
+  margin-top: 3.5rem;
+}
+
+.featured ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 30rem), 1fr));
+  gap: 1.25rem;
+  margin-top: 0.9rem;
+}
+
+.featured li {
+  display: grid;
+  grid-template-columns: 10rem 1fr;
+  gap: 1.5rem;
+  padding: 1.75rem;
+  background: var(--paper);
+}
+
+.featured .body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.featured .body p:last-of-type {
+  margin-bottom: 1.5rem;
+}
+
+.featured h3 {
+  margin-bottom: 0.75rem;
+  font-size: 1.6rem;
+  font-weight: 750;
+  font-stretch: 112%;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+.demo {
+  display: inline-block;
+  margin-top: auto;
+  padding: 0.7rem 1.15rem;
+  background: var(--ink);
+  color: var(--paper);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.demo:hover {
+  background: var(--field);
+  color: var(--ink);
+}
+
+/* Client work */
+.work {
+  padding-block: 4rem 5rem;
+}
+
+.work ul {
+  margin-top: 0.9rem;
+}
+
+.work li {
+  display: grid;
+  grid-template-columns: 7rem minmax(0, 1.7fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 0 2rem;
+  padding: 0.25rem 1rem 0.25rem 0;
+  border-top: 1px solid var(--rule);
+  background: var(--paper);
+}
+
+.work li:hover {
+  background: var(--field-pale);
+}
+
+.work h3 {
+  font-size: 1.25rem;
+  font-weight: 650;
+  line-height: 1.3;
+  text-wrap: balance;
+}
+
+.what p {
+  color: var(--grey);
+}
+
+.stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15rem 1rem;
+}
+
+.stack .hit {
+  padding-inline: 0.35rem;
+  margin-inline: -0.35rem;
+  background: var(--field);
+}
+
+/* Rows that stay slide to their new place when the filter changes. */
+.row-move {
+  transition: transform 0.3s ease;
+}
+
+.row-leave-active {
+  display: none !important;
+}
+
+/* Footer */
+footer {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+footer .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem 2rem;
+  padding-block: 2.25rem;
+}
+
+footer a {
+  font-weight: 600;
+}
+
+footer :focus-visible {
+  outline-color: var(--field);
+}
+
+@media (max-width: 47.99rem) {
+  .intro {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: 'home' 'name' 'photo' 'about';
+    grid-template-rows: none;
+  }
+
+  .photo {
+    width: min(100%, 20rem);
+    margin-bottom: 1.5rem;
+  }
+
+  .featured li {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 1.25rem;
+  }
+
+  .featured .logo {
+    width: 8rem;
+  }
+
+  .work li {
+    grid-template-columns: 5rem minmax(0, 1fr);
+    gap: 0.35rem 1.1rem;
+    padding-block: 1rem;
+  }
+
+  .work .logo {
+    grid-row: span 2;
+    align-self: start;
+  }
+
+  .work h3 {
+    font-size: 1.125rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .row-move {
+    transition: none;
+  }
+}
