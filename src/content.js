@@ -154,6 +154,7 @@ export const portfolio = {
   links: [
     { label: 'louis.trevino@gmail.com', url: 'mailto:louis.trevino@gmail.com' },
     { label: 'LinkedIn', url: 'https://www.linkedin.com/in/louistrevino/' },
+    { label: 'Agentic AI Certified', url: 'https://maven.com/wrap-up/0dd9baca'},
   ],
 }
 

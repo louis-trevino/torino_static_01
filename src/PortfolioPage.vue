@@ -57,7 +57,7 @@ const linkLabel = (url) => (new URL(url).hostname.endsWith('loom.com') ? 'Watch 
           <p v-for="text in portfolio.bio" :key="text">{{ text }}</p>
           <ul v-if="portfolio.links.length" class="links">
             <li v-for="link in portfolio.links" :key="link.url">
-              <a :href="link.url">{{ link.label }}</a>
+              <a :href="link.url" target="_New">{{ link.label }}</a>
             </li>
           </ul>
         </div>
