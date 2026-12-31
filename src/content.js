@@ -144,11 +144,11 @@ export const devProjects = [
 // Intro of the portfolio page (team/luis_c_trevino.html), which lists devProjects.
 export const portfolio = {
   name: 'Luis C. Trevino',
-  role: 'Software Developer and Architect',
+  role: 'Software Engineer / Architect / AI Engineer',
   photo: { src: 'img/team/luis_c_trevino/img_luis_c_trevino_01.jpg', alt: 'Illustrated portrait of Luis C. Trevino' },
   bio: [
     'I build back-end applications and content platforms for Canadian public institutions, banking, telecom and gaming, mostly in Java and Golang.',
-    'At Torino Consulting I build RAG pipelines and multi-agent apps in Python.',
+    'At Torino Consulting I build RAG pipelines and multi-agent AI apps in Python.',
   ],
   // Contact links under the bio, e.g. { label: 'LinkedIn', url: 'https://...' } or 'mailto:...'
   links: [
