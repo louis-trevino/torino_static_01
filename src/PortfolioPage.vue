@@ -120,10 +120,13 @@ const linkLabel = (url) => (new URL(url).hostname.endsWith('loom.com') ? 'Watch 
     </section>
   </main>
 
+  <!-- 
   <footer>
     <div class="wrap">
       <p>{{ portfolio.name }} is part of the team at {{ company.name }}.</p>
       <a :href="`${ROOT}#contact`">Contact {{ company.name }}</a>
     </div>
   </footer>
+  -->
+
 </template>
