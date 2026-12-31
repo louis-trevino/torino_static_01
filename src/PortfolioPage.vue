@@ -46,7 +46,7 @@ const linkLabel = (url) => (new URL(url).hostname.endsWith('loom.com') ? 'Watch 
 
   <div class="field">
     <header class="wrap intro">
-      <a class="home" :href="ROOT">{{ company.name }}</a>
+      <a class="home" :href="ROOT">Portfolio</a>
       <h1>{{ portfolio.name }}</h1>
       <div v-if="portfolio.photo" class="photo">
         <img :src="ROOT + portfolio.photo.src" :alt="portfolio.photo.alt" width="621" height="614" />
